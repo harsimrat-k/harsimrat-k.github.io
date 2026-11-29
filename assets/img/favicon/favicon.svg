@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <defs>
+    <style>
+      .bg  { fill: #813d9c; }
+      .txt { fill: #ffffff; font-family: Cambria, Georgia, serif; font-weight: 700; font-size: 15px; }
+      @media (prefers-color-scheme: dark) {
+        .bg  { fill: #c4a9f7; }
+        .txt { fill: #1e1e1e; }
+      }
+    </style>
+  </defs>
+  <!-- rounded square background -->
+  <rect class="bg" width="32" height="32" rx="7"/>
+  <!-- initials HK, centred -->
+  <text class="txt" x="50%" y="50%" dominant-baseline="central" text-anchor="middle" letter-spacing="-0.5">HK</text>
+</svg>
